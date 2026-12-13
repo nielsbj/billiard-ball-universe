@@ -84,6 +84,12 @@ def untag(s):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+# Every flag kind the converter can raise, declared by name. The census in
+# FLAGS.md is seeded from this at zero, so a detector that stops matching
+# prints "KIND: 0" instead of silently dropping out of the report.
+KINDS = ("FOOTNOTE", "FIGURE", "TABLE", "BOX", "MATH", "PAGEREF")
+
+
 class Converter:
     def __init__(self):
         self.flags = []          # (file, kind, detail)
@@ -91,6 +97,7 @@ class Converter:
         self.unknown = []
 
     def flag(self, fname, kind, detail):
+        assert kind in KINDS, f"undeclared flag kind {kind!r} - add it to KINDS"
         self.flags.append((fname, kind, detail))
 
     def convert(self, fname, src):
@@ -299,7 +306,7 @@ def main():
 
     total_words = sum(w for _, w in index)
     total_chars = sum((OUT / n).stat().st_size for n, _ in index)
-    kinds = {}
+    kinds = dict.fromkeys(KINDS, 0)
     for _, kind, _ in conv.flags:
         kinds[kind] = kinds.get(kind, 0) + 1
 

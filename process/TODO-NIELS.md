@@ -189,7 +189,13 @@
       Office's receipt, which has happened; the offsite-screening worry is moot. Tracking
       screenshots in `nbj/rights/usco-mailing/`. **Nothing to do but wait ~4–6 months for the
       certificate at the MBE box (roughly Feb–Apr 2027) — which is the reason the MBE box has
-      to stay alive, and the one live dependency.** One loose end, not on the clock: *the $65
+      to stay alive, and the one live dependency.** **The box itself is confirmed ACTIVE since
+      2026-10-07** (activation notice + their written "nothing outstanding, it is active
+      now"; found in the mailbox and logged 2026-12-13 in
+      `nbj/rights/MBE_BOX_ACTIVE_2026-10-07.md` — the two-month "MBE silent" alarm was a
+      logging miss, not their silence). Unlogged in passing: eCO warned on 2026-11-16 that
+      the account password expired 11-24 — the next login will ask for a new one, nothing
+      more. One loose end, not on the clock: *the $65
       is not evidenced in `nbj/rights/`.* The folder's USCO PDF is eCO's application receipt
       and carries no payment reference; Pay.gov sends no email. Pull it from eCO's case
       payment status or the 09-25 card statement before the certificate lands — recorded in
